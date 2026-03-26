@@ -1,0 +1,78 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Distribuicao / build
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Arquivos de instalacao
+
+pip-wheel-metadata/
+
+# Ambiente virtual
+
+venv/
+.venv/
+env/
+ENV/
+
+# Variaveis de ambiente
+
+.env
+.env.*
+*.env
+
+# Testes / coverage
+
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+
+# IDEs / Editores
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+
+*.log
+
+# Docker
+
+*.pid
+*.seed
+
+# Banco de dados
+
+*.sqlite3
+*.db
+
+# Sistema operacional
+
+.DS_Store
+Thumbs.db
+
+# Arquivos locais
+
+*.local
+
+# Projeto
+**/**pycache**/
+
+# Temporarios
+
+tmp/
+temp/
