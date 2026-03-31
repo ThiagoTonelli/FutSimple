@@ -4,15 +4,13 @@ class etl:
         self.request = request
     
     def extract(self):
-        return self.request.get()
+        raise NotImplementedError("Implementar lógica de extração dos dados")
     
     def transform(self, data):
-        # Implementar lógica de transformação dos dados
-        return data
+        raise NotImplementedError("Implementar lógica de transformação dos dados")
     
     def load(self, transformed_data):
-        # Implementar lógica de carregamento dos dados
-        pass
+        raise NotImplementedError("Implementar lógica de carregamento dos dados")
     
     def run(self):
         data = self.extract()
